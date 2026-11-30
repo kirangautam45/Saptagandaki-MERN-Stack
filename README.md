@@ -170,7 +170,7 @@ Session-by-session teaching notes for each module: [TOPICS.md](TOPICS.md)
 | VS Code | ESLint + Prettier extensions |
 | MongoDB Atlas | Free M0 cluster |
 | Postman / Thunder Client | For testing API routes |
-| Git + GitHub | Students push their work every class |
+| Git + GitHub | Students push their work every class. First-time setup: [git.md](git.md) |
 
 Accounts to create before Module 3: [MongoDB Atlas](https://www.mongodb.com/atlas), [Render](https://render.com) or [Railway](https://railway.app), [Vercel](https://vercel.com) or [Netlify](https://netlify.com).
 
